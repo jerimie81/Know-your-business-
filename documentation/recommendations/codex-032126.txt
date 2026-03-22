@@ -1,0 +1,13 @@
+Quick wins (high impact, low effort)
+- Remove node_modules from the repo; add a .gitignore and a short CONTRIBUTING.md describing install/run steps and branch policy.
+- Collapse duplicated/empty root docs; link them to the detailed versions under documentation/ to avoid drift.
+- Add a “demo mode” toggle and banner so stakeholders know the data is simulated.
+- Create 2–3 preset vertical/market configs (e.g., HVAC in Toronto, Coffee shops in Austin) to prove generalizability without full data plumbing.
+- Add basic telemetry (page view + CTA clicks) and an error boundary to catch client/runtime failures.
+
+Next-level improvements (need engineering time)
+- Wire the onboarding flow to real APIs: Google Places for competitors + reviews; Vertex/Gemini for personas/ad copy; cache results with Redis/Upstash.
+- Multi-city support: parameterize city, currency, and seasonality; auto-load local benchmarks and personas from a small KB or Supabase table.
+- Security/identity: add OAuth (Google/Clerk), rate limiting, and per-user storage for generated plans; implement consent and PII deletion requests.
+- Testing/QA: add unit tests for UI components and golden-question logic; snapshot tests for PDF/export payloads; set up CI on push.
+- Go-to-market: define pricing tiers (Free trial, Pro, Agency) and instrument conversion events for Product Hunt/landing traffic.

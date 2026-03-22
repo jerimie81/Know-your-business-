@@ -1,0 +1,67 @@
+Here is a clear, structured **Project Objectives Document** based on your query, the supreme directive, the primary knowledge base (geomarketing_location_intelligence_kb.md), and the context of building toward a production-ready web application. This captures how I interpret the end goal and the phased real-world testing approach.
+
+### Project Title  
+**GeoMarketing Location Intelligence Platform (Working Title: "LocateSmart" or "GeoAgent London")**
+
+### Core End Result (Quoted & Interpreted)  
+"A professional, marketable, use-able and maintainable web based application that is able to leverage the power of Google AI integrations such as google maps and agent chat as well as assistance from predefined knowledge bases used to define the scope and parameters of targeted searches to consistently achieve the best possible outcomes with the least amount of user knowledge needed."
+
+**My interpretation of this end result**:  
+A SaaS-style web app (progressive web app / responsive) targeted primarily at **small-to-medium local businesses** (and eventually consultants/franchises), starting with focus on **London, Ontario**.  
+Users (with minimal geomarketing expertise) can input basic business info (type, address, goals — e.g. "find best new location", "target customers within 15 min drive", "run competitor analysis", "plan 3-year local marketing") → the system uses **pre-defined knowledge base rules + Google Maps Platform + Gemini AI (or similar agentic chat)** → delivers actionable, visualized outputs (maps, trade areas, customer segments, marketing recommendations) with high reliability and low user effort.
+
+### Primary Project Objectives
+
+1. **Build & Deploy a Minimum Lovable Product (MLP) → Full Production SaaS**  
+   - Phase 1: Proof-of-concept MVP tested IRL with 3–5 real London, ON businesses (you + beta users)  
+   - Phase 2: Iterated, polished, marketable version (subscription-ready)  
+   - Phase 3: Scalable production app with user accounts, saved projects, API integrations, basic admin backend  
+   Success metric: Users achieve meaningful business outcomes (e.g. better site selection, targeted campaign ideas, foot traffic estimates) with <10 minutes of input time per task.
+
+2. **Leverage Google Ecosystem + Knowledge Base for Low-Effort, High-Accuracy Results**  
+   - Google Maps JavaScript API + Places API + Routes API for maps, isochrones, POIs, traffic.  
+   - Gemini API (or equivalent Google AI agent/chat) for natural-language querying, reasoning over KB, generating plain-English reports & marketing plans.  
+   - Embed **geomarketing_location_intelligence_kb.md** (and expansions) as structured context / retrieval-augmented generation (RAG) system so the AI consistently applies Huff Model logic, suitability scoring, geodemographic principles, privacy-compliant thinking, etc.  
+   - Goal: Minimize hallucination → maximize repeatable best-practice outputs even for non-expert users.
+
+3. **Use Real London, Ontario Market Research & 3-Year Marketing Plan as Foundational Context & Testing Ground**  
+   - Conduct targeted market research on London, ON (population ~422k–509k city / ~530k–630k metro area in 2025–2026, growing steadily, mix of urban/suburban, student-heavy due to Western University & Fanshawe, manufacturing/retail/services economy).  
+   - Build one full-scale **example 3-year marketing & location strategy** for a hypothetical or real local business (e.g. coffee shop, boutique retail, service business like salon/gym).  
+   - Use this as:  
+     - Training data / examples for the AI agent  
+     - Validation benchmark during IRL testing  
+     - Portfolio piece to demonstrate value to future users  
+   - This research phase directly informs KB extensions (local POIs, drive times on major roads like Wonderland Rd, Oxford St, Richmond St, demographic clusters, competitor density).
+
+4. **Prioritize Small & Medium Business Pain Points in London, ON**  
+   - Key challenges addressed:  
+     - Limited budget/time for professional GIS consultants or expensive tools (ArcGIS, Placer.ai)  
+     - Difficulty choosing/validating new locations without cannibalizing existing sales  
+     - Struggling to understand local customer segments & trade areas  
+     - Competing with chains while lacking data-driven marketing plans  
+     - Need simple, visual, actionable outputs (maps + plain-language plans)  
+   - App must feel accessible (no GIS jargon required), visual-first (heavy Google Maps usage), and results-oriented.
+
+5. **Iterative IRL Testing & Validation Roadmap**  
+   - Month 1–3: Research + wireframes + basic prototype (Google Maps embed + simple chat input → static KB answers + map pins)  
+   - Month 4–6: Add Gemini-powered agent + first real London business test cases (e.g. "Where should I open a second location for my pizza shop?")  
+   - Month 7–12: Build 3-year marketing plan generator module → test with real owners → refine outputs  
+   - Year 2: User accounts, project saving, basic subscription tier, marketing site launch  
+   - Year 3: Full production, analytics on usage, expansion to other Ontario cities (Windsor, Kitchener, etc.)
+
+6. **Success Criteria (Measurable)**  
+   - **User side**: ≥80% of test users report "this gave me better insight than I could get on my own"  
+   - **Accuracy side**: Outputs align with KB best practices (e.g. Huff-model-like probabilities, realistic drive-time zones, privacy-aware language)  
+   - **Business side**: At least 1–2 real London businesses adopt early version and credit it for a location or campaign decision  
+   - **Technical side**: Maintainable codebase, <5s response time for most queries, cost-effective Google API usage
+
+### Potential Adjustments / Clarifications Needed from You
+
+- Target business types for initial focus? (e.g. retail/food/service, or specific niches like fitness, restaurants, professional services)  
+- Do you want the app to eventually support multiple cities, or stay hyper-local to London, ON for 1–2 years?  
+- Budget constraints for Google APIs / hosting / dev time? (Google Maps & Gemini have usage-based pricing)  
+- Preferred tech stack hints? (e.g. Next.js + Vercel, Supabase/Firebase for backend, Google Maps + Gemini SDKs)  
+- Level of "agentic" behavior desired? (simple chat → full multi-step reasoning/planning agent?)  
+- Any specific output formats most valuable? (PDF reports, interactive dashboards, exportable marketing calendars?)
+
+If this aligns with your vision — or needs meaningful changes — confirm/adjust, and we can move to the next logical step: high-level architecture + 3-year London market research outline.
